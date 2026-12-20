@@ -1,0 +1,425 @@
+
+/* General styling */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8cc;
+    color: #111111;
+    line-height: 1.6;
+}
+
+
+/* Header */
+
+header {
+    background-color: #111111;
+    color: #ffdf00;
+    padding: 20px 7%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.logo p {
+    margin: 0;
+    color: #ffdf00;
+    font-size: 13px;
+}
+
+
+/* Navigation */
+
+.nav-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links a {
+    color: #ffdf00;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+
+/* Main page layout */
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+main {
+    min-width: 0;
+}
+
+
+/* Hero section */
+
+.hero {
+    background-color: #ffdf00;
+    border-radius: 12px;
+    padding: 35px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.small-heading {
+    color: #111111;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 10px 0;
+    color: #111111;
+}
+
+.hero-text p {
+    color: #111111;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #111111;
+    color: #ffdf00;
+    padding: 11px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.main-button:hover {
+    background-color: #333333;
+}
+
+.hero-image {
+    flex: 1;
+    margin: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+figcaption {
+    font-size: 12px;
+    color: #111111;
+    text-align: center;
+    margin-top: 6px;
+}
+
+
+/* General content sections */
+
+.content-section {
+    margin-top: 45px;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: #111111;
+    margin: 5px 0;
+    font-size: 25px;
+}
+
+.section-heading p {
+    color: #111111;
+}
+
+
+/* Course cards */
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.course-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #111111;
+}
+
+.course-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    color: #111111;
+    margin-top: 0;
+}
+
+.card-content p {
+    color: #111111;
+    font-size: 14px;
+}
+
+.card-content a,
+.resource-item a {
+    color: #111111;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.card-content a:hover,
+.resource-item a:hover {
+    color: #b38f00;
+}
+
+
+/* Resource section */
+
+.resources-section {
+    background-color: #ffdf00;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.resource-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.resource-item {
+    background-color: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 4px solid #111111;
+}
+
+.resource-item h3 {
+    margin-top: 0;
+    color: #111111;
+}
+
+.resource-item p {
+    color: #111111;
+}
+
+
+/* Multimedia section */
+
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.media-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #111111;
+}
+
+.media-card h3 {
+    color: #111111;
+}
+
+.media-card p {
+    color: #111111;
+    font-size: 14px;
+}
+
+video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+/* Sidebar */
+
+aside {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar-box {
+    background-color: #ffdf00;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #111111;
+}
+
+.sidebar-box h2 {
+    color: #111111;
+    font-size: 20px;
+    margin-top: 0;
+}
+
+.sidebar-box h3 {
+    color: #111111;
+    font-size: 15px;
+}
+
+.sidebar-box p,
+.sidebar-box li {
+    color: #111111;
+    font-size: 14px;
+}
+
+.sidebar-box ul {
+    padding-left: 20px;
+}
+
+.sidebar-box a {
+    color: #111111;
+    text-decoration: underline;
+}
+
+.sidebar-box a:hover {
+    color: #b38f00;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #111111;
+    color: #ffdf00;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 50px;
+}
+
+footer h2 {
+    margin: 0;
+}
+
+footer p {
+    color: #ffdf00;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+
+/* Tablet layout */
+
+@media (max-width: 900px) {
+
+    .page-layout {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .page-layout {
+        grid-template-columns: 1fr;
+        margin-top: 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 22px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .media-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resources-section {
+        padding: 18px;
+    }
+
+}
